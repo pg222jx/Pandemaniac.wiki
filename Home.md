@@ -2,7 +2,7 @@
 ### Project
 - [Vision](Vision)
 - [Risk list](Risk list)
-- [Product backlog](Productbacklog)
+- [Product backlog](https://github.com/pg222jx/Pandemaniac/wiki/Product-backlog)
 - [Sprint backlog](Sprint backlog)
 
 ### Testing
