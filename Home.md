@@ -7,7 +7,7 @@
 
 ### Testing
 - [Test specification](Test specification)
-- [Automated tests](https://gitlab.lnu.se/1dv430/student/pg222jx/project/-/tree/master/pandemaniac/src/Tests)
+- [Automated tests](https://github.com/pg222jx/Pandemaniac/tree/master/src/Tests)
 - [Test suit 1](Test suit 1)
 - [Test suit 2](Test suit 2)
 - [Test suit 3](Test suit 3)
@@ -20,6 +20,5 @@
 
 ### Releasing project
 - [Website](https://pandemaniac-afc6f.web.app/)
-- [Source code](https://gitlab.lnu.se/1dv430/student/pg222jx/project)
+- [Source code](https://github.com/pg222jx/Pandemaniac)
 - [Post Mortem](Post Mortem)
-- [Demo](https://youtu.be/oJSNR9b4MGo)
